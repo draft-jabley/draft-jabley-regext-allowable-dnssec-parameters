@@ -388,7 +388,7 @@ checks in {{Section 4 of RFC10026}}.
 
 Those checks ({{Section 4.1 of RFC10026}}, item 1b, and
 {{Section 4.2.1 of RFC10026}}) require the parent to confirm that a
-DS RRset derived from CDS or CDNSKEY records would allow the child
+DS RRSet derived from CDS or CDNSKEY records would allow the child
 zone to be validated, using an algorithm and digest type whose "Use
 for DNSSEC Validation" requirement level is "&#82;ECOMMENDED" or "&#77;UST".
 Since "&#77;UST" is not a permitted value in that column
@@ -398,7 +398,7 @@ An algorithm or digest type assigned under the Specification
 Required policy has the value "&#77;AY" in every column, and any other
 value requires Standards Action ({{Section 2.2 of RFC9904}}). Newly
 assigned algorithms are therefore likely to start at "&#77;AY". A DS
-RRset whose only algorithm has that requirement level therefore
+RRSet whose only algorithm has that requirement level therefore
 cannot be provisioned through CDS or CDNSKEY processing that follows
 {{RFC10026}}. The same document
 notes that its checks need not be applied to DS data that are
