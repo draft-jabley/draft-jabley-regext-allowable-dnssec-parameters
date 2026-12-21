@@ -1640,7 +1640,7 @@ recommendations, and in particular does not relax the acceptance
 checks in <span><a href="https://rfc-editor.org/rfc/rfc10026#section-4" class="relref">Section 4</a> of [<a href="#RFC10026" class="cite xref">RFC10026</a>]</span>.<a href="#section-5.5.2-1" class="pilcrow">¶</a></p>
 <p id="section-5.5.2-2">Those checks (<span><a href="https://rfc-editor.org/rfc/rfc10026#section-4.1" class="relref">Section 4.1</a> of [<a href="#RFC10026" class="cite xref">RFC10026</a>]</span>, item 1b, and
 <span><a href="https://rfc-editor.org/rfc/rfc10026#section-4.2.1" class="relref">Section 4.2.1</a> of [<a href="#RFC10026" class="cite xref">RFC10026</a>]</span>) require the parent to confirm that a
-DS RRset derived from CDS or CDNSKEY records would allow the child
+DS RRSet derived from CDS or CDNSKEY records would allow the child
 zone to be validated, using an algorithm and digest type whose "Use
 for DNSSEC Validation" requirement level is "RECOMMENDED" or "MUST".
 Since "MUST" is not a permitted value in that column
@@ -1649,7 +1649,7 @@ Since "MUST" is not a permitted value in that column
 Required policy has the value "MAY" in every column, and any other
 value requires Standards Action (<span><a href="https://rfc-editor.org/rfc/rfc9904#section-2.2" class="relref">Section 2.2</a> of [<a href="#RFC9904" class="cite xref">RFC9904</a>]</span>). Newly
 assigned algorithms are therefore likely to start at "MAY". A DS
-RRset whose only algorithm has that requirement level therefore
+RRSet whose only algorithm has that requirement level therefore
 cannot be provisioned through CDS or CDNSKEY processing that follows
 <span>[<a href="#RFC10026" class="cite xref">RFC10026</a>]</span>. The same document
 notes that its checks need not be applied to DS data that are
