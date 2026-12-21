@@ -19,8 +19,8 @@ venue:
   type: "Working Group"
   mail: "regext@ietf.org"
   arch: "https://mailarchive.ietf.org/arch/browse/regext/"
-  github: "ableyjoe/draft-jabley-regext-allowable-dnssec-parameters"
-  latest: "https://ableyjoe.github.io/draft-jabley-regext-allowable-dnssec-parameters/draft-jabley-regext-allowable-dnssec-parameters.html"
+  github: "draft-jabley/draft-jabley-regext-allowable-dnssec-parameters"
+  latest: "https://draft-jabley.github.io/draft-jabley-regext-allowable-dnssec-parameters/draft-jabley-regext-allowable-dnssec-parameters.html"
 
 author:
  -
