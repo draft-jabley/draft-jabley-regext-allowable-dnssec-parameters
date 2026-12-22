@@ -606,9 +606,9 @@ Table of Contents
    [I-D.jabley-dnsop-pq-dnssec-transition]
               Abley, J., "A Transition Plan for Post-Quantum DNSSEC",
               Work in Progress, Internet-Draft, draft-jabley-dnsop-pq-
-              dnssec-transition-00, 2026,
+              dnssec-transition-01, 2026,
               <https://datatracker.ietf.org/doc/html/draft-jabley-dnsop-
-              pq-dnssec-transition-00>.
+              pq-dnssec-transition-01>.
 
    [RFC4509]  Hardaker, W., "Use of SHA-256 in DNSSEC Delegation Signer
               (DS) Resource Records (RRs)", RFC 4509,
@@ -802,6 +802,8 @@ B.4.  draft-jabley-regext-allowable-dnssec-parameters-04
 
    Spelled RRSet consistently, and named the models used in the note on
    the use of AI tools.
+
+   Updated the references to companion drafts.
 
 Acknowledgments
 
