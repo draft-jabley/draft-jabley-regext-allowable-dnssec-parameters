@@ -106,11 +106,10 @@ Table of Contents
      9.2.  Informative References
    Appendix A.  Example Allowlist Generator
    Appendix B.  Change History
-     B.1.  draft-jabley-regext-allowable-dnssec-parameters-00
-     B.2.  draft-jabley-regext-allowable-dnssec-parameters-01
-     B.3.  draft-jabley-regext-allowable-dnssec-parameters-02
-     B.4.  draft-jabley-regext-allowable-dnssec-parameters-03
-     B.5.  draft-jabley-regext-allowable-dnssec-parameters-04
+     B.1.  draft-jabley-regext-allowable-dnssec-parameters-01
+     B.2.  draft-jabley-regext-allowable-dnssec-parameters-02
+     B.3.  draft-jabley-regext-allowable-dnssec-parameters-03
+     B.4.  draft-jabley-regext-allowable-dnssec-parameters-04
    Acknowledgments
    Author's Address
 
@@ -752,16 +751,12 @@ Appendix B.  Change History
 
    This section is intended to be removed before publication.
 
-B.1.  draft-jabley-regext-allowable-dnssec-parameters-00
-
-   Initial draft circulated for comment.
-
-B.2.  draft-jabley-regext-allowable-dnssec-parameters-01
+B.1.  draft-jabley-regext-allowable-dnssec-parameters-01
 
    Added a script to illustrate how allow lists might be constructed
    using the machine interface to the relevant IANA registries.
 
-B.3.  draft-jabley-regext-allowable-dnssec-parameters-02
+B.2.  draft-jabley-regext-allowable-dnssec-parameters-02
 
    Added a section on implementation decisions, and discussion on the
    relative simplicity of managing allowlists for algorithm numbers vs.
@@ -780,7 +775,7 @@ B.3.  draft-jabley-regext-allowable-dnssec-parameters-02
    that reflects intent.  Added an example to Section 5.3 in the hope
    that it is now clearer.
 
-B.4.  draft-jabley-regext-allowable-dnssec-parameters-03
+B.3.  draft-jabley-regext-allowable-dnssec-parameters-03
 
    Shortened the introduction and removed repetition between the
    recommendations and the security considerations.  Referred to draft-
@@ -794,7 +789,7 @@ B.4.  draft-jabley-regext-allowable-dnssec-parameters-03
    SSAC report SAC137, which recommends the same policy for algorithm
    numbers.
 
-B.5.  draft-jabley-regext-allowable-dnssec-parameters-04
+B.4.  draft-jabley-regext-allowable-dnssec-parameters-04
 
    Referred to the registry workstream in draft-jabley-dnsop-pq-dnssec-
    transition, which no longer describes a sequence of steps.  Spelled
