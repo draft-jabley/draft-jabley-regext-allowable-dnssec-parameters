@@ -652,6 +652,13 @@ DS records; regenerated the example allowlist output accordingly.
 Cited SSAC report SAC137, which recommends the same policy for
 algorithm numbers.
 
+## draft-jabley-regext-allowable-dnssec-parameters-04
+
+Referred to the registry workstream in
+draft-jabley-dnsop-pq-dnssec-transition, which no longer describes a
+sequence of steps. Spelled RRSet consistently, and named the models
+used in the note on the use of AI tools.
+
 
 # Acknowledgments
 {:numbered="false"}
