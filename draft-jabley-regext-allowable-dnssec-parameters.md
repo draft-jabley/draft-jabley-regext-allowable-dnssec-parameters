@@ -96,8 +96,8 @@ specified to replace them. Each is assigned a new codepoint, and
 following current guidance is only possible if registries and
 registrars accept it. The transition to post-quantum algorithms,
 described in {{I-D.jabley-dnsop-pq-dnssec-transition}}, is one
-current example, and one of its parallel workstreams is that
-registries accept DS data for the new algorithms.
+current example, and its registry workstream is the acceptance
+of DS data for the new algorithms.
 
 Registries and registrars often constrain the values they accept
 using allowlists, whose contents, publication and maintenance vary.
