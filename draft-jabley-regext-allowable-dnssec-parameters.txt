@@ -4,8 +4,8 @@
 
 Registration Protocols Extensions                               J. Abley
 Internet-Draft                                                Cloudflare
-Intended status: Best Current Practice                  21 December 2026
-Expires: 24 June 2027
+Intended status: Best Current Practice                  22 December 2026
+Expires: 25 June 2027
 
 
                  Acceptance of DNSSEC Parameters in EPP
@@ -62,7 +62,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 24 June 2027.
+   This Internet-Draft will expire on 25 June 2027.
 
 Copyright Notice
 
@@ -106,10 +106,10 @@ Table of Contents
      9.2.  Informative References
    Appendix A.  Example Allowlist Generator
    Appendix B.  Change History
-     B.1.  draft-jabley-regext-allowable-dnssec-parameters-00
-     B.2.  draft-jabley-regext-allowable-dnssec-parameters-01
-     B.3.  draft-jabley-regext-allowable-dnssec-parameters-02
-     B.4.  draft-jabley-regext-allowable-dnssec-parameters-03
+     B.1.  draft-jabley-regext-allowable-dnssec-parameters-01
+     B.2.  draft-jabley-regext-allowable-dnssec-parameters-02
+     B.3.  draft-jabley-regext-allowable-dnssec-parameters-03
+     B.4.  draft-jabley-regext-allowable-dnssec-parameters-04
    Acknowledgments
    Author's Address
 
@@ -132,8 +132,8 @@ Table of Contents
    following current guidance is only possible if registries and
    registrars accept it.  The transition to post-quantum algorithms,
    described in [I-D.jabley-dnsop-pq-dnssec-transition], is one current
-   example, and its first step is that registries accept DS data for the
-   new algorithms.
+   example, and its registry workstream is the acceptance of DS data for
+   the new algorithms.
 
    Registries and registrars often constrain the values they accept
    using allowlists, whose contents, publication and maintenance vary.
@@ -751,47 +751,57 @@ Appendix B.  Change History
 
    This section is intended to be removed before publication.
 
-B.1.  draft-jabley-regext-allowable-dnssec-parameters-00
-
-   Initial draft circulated for comment.
-
-B.2.  draft-jabley-regext-allowable-dnssec-parameters-01
+B.1.  draft-jabley-regext-allowable-dnssec-parameters-01
 
    Added a script to illustrate how allow lists might be constructed
    using the machine interface to the relevant IANA registries.
 
-B.3.  draft-jabley-regext-allowable-dnssec-parameters-02
+B.2.  draft-jabley-regext-allowable-dnssec-parameters-02
 
    Added a section on implementation decisions, and discussion on the
    relative simplicity of managing allowlists for algorithm numbers vs.
    digest types, given the potential implications of different digest
    sizes on (e.g.) database schemas.  Correspondingly, tightened the
    restrictions around private-use digest types and reflected that
-   change in the recommendations in the example script.  Extended the
-   scope to the EPP key data interface, and reorganised the
+   change in the recommendations in the example script.
+
+   Extended the scope to the EPP key data interface, and reorganised the
    recommendations around a single principle: values that need no local
    implementation MUST be accepted, and values that do (e.g. new digest
    types) MAY be rejected until the registry has implemented them.
+
    Described the relationship with CDS/CDNSKEY processing and RFC 10026,
    which this document does not modify, and why the EPP DS data
-   interface remains the route for newly assigned algorithms.  Removed
-   the arbitrary targets for implementing changes and replaced with text
-   that reflects intent.  Added an example to Section 5.3 in the hope
-   that it is now clearer.
+   interface remains the route for newly assigned algorithms.
 
-B.4.  draft-jabley-regext-allowable-dnssec-parameters-03
+   Removed the arbitrary targets for implementing changes and replaced
+   with text that reflects intent.  Added an example to Section 5.3 in
+   the hope that it is now clearer.
+
+B.3.  draft-jabley-regext-allowable-dnssec-parameters-03
 
    Shortened the introduction and removed repetition between the
    recommendations and the security considerations.  Referred to draft-
    jabley-dnsop-pq-dnssec-transition for the post-quantum transition, of
    which this document is the first step, instead of describing it here.
-   Regenerated the example allowlist output, which now includes
-   algorithm 19.  Added a note on the use of AI tools in preparing the
-   document.  Digest types marked "MUST NOT" for delegation in the IANA
-   registry are now rejected, so that registries do not publish SHA-1 DS
-   records; regenerated the example allowlist output accordingly.  Cited
-   SSAC report SAC137, which recommends the same policy for algorithm
-   numbers.
+
+   Digest types marked "MUST NOT" for delegation in the IANA registry
+   are now rejected, so that registries do not publish SHA-1 DS records.
+   Regenerated the example allowlist output accordingly; it now also
+   includes algorithm 19.
+
+   Cited SSAC report SAC137, which recommends the same policy for
+   algorithm numbers.
+
+   Added a note on the use of AI tools in preparing the document.
+
+B.4.  draft-jabley-regext-allowable-dnssec-parameters-04
+
+   Referred to the registry workstream in draft-jabley-dnsop-pq-dnssec-
+   transition, which no longer describes a sequence of steps.
+
+   Spelled RRSet consistently, and named the models used in the note on
+   the use of AI tools.
 
 Acknowledgments
 
