@@ -56,7 +56,7 @@ informative:
       organization: Cloudflare
     date: 2026
     seriesinfo:
-      Internet-Draft: draft-jabley-dnsop-pq-dnssec-transition-00
+      Internet-Draft: draft-jabley-dnsop-pq-dnssec-transition-01
     refcontent: Work in Progress
 
 --- abstract
@@ -664,6 +664,8 @@ sequence of steps.
 
 Spelled RRSet consistently, and named the models used in the note on
 the use of AI tools.
+
+Updated the references to companion drafts.
 
 
 # Acknowledgments
