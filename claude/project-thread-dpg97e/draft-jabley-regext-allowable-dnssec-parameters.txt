@@ -110,6 +110,7 @@ Table of Contents
      B.2.  draft-jabley-regext-allowable-dnssec-parameters-01
      B.3.  draft-jabley-regext-allowable-dnssec-parameters-02
      B.4.  draft-jabley-regext-allowable-dnssec-parameters-03
+     B.5.  draft-jabley-regext-allowable-dnssec-parameters-04
    Acknowledgments
    Author's Address
 
@@ -792,6 +793,13 @@ B.4.  draft-jabley-regext-allowable-dnssec-parameters-03
    records; regenerated the example allowlist output accordingly.  Cited
    SSAC report SAC137, which recommends the same policy for algorithm
    numbers.
+
+B.5.  draft-jabley-regext-allowable-dnssec-parameters-04
+
+   Referred to the registry workstream in draft-jabley-dnsop-pq-dnssec-
+   transition, which no longer describes a sequence of steps.  Spelled
+   RRSet consistently, and named the models used in the note on the use
+   of AI tools.
 
 Acknowledgments
 
