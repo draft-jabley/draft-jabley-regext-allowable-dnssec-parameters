@@ -2034,20 +2034,21 @@ using the machine interface to the relevant IANA registries.<a href="#appendix-B
 <a href="#appendix-B.2" class="section-number selfRef">B.2. </a><a href="#name-draft-jabley-regext-allowabl" class="section-name selfRef">draft-jabley-regext-allowable-dnssec-parameters-02</a>
         </h3>
 <p id="appendix-B.2-1">Added a section on implementation decisions, and discussion on the
-relative simplicity of managing allowlists for algorithm numbers
-vs. digest types, given the potential implications of different digest
+relative simplicity of managing allowlists for algorithm numbers vs.
+digest types, given the potential implications of different digest
 sizes on (e.g.) database schemas. Correspondingly, tightened the
 restrictions around private-use digest types and reflected that change
-in the recommendations in the example script. Extended the scope to
-the EPP key data interface, and reorganised the recommendations around
-a single principle: values that need no local implementation <span class="bcp14">MUST</span> be
-accepted, and values that do (e.g. new digest types) <span class="bcp14">MAY</span> be rejected
-until the registry has implemented them. Described the relationship
-with CDS/CDNSKEY processing and RFC 10026, which this document does not
-modify, and why the EPP DS data interface remains the route for newly
-assigned algorithms.  Removed the arbitrary targets for implementing
-changes and replaced with text that reflects intent. Added an example
-to <a href="#existing" class="auto internal xref">Section 5.3</a> in the hope that it is now clearer.<a href="#appendix-B.2-1" class="pilcrow">¶</a></p>
+in the recommendations in the example script.<a href="#appendix-B.2-1" class="pilcrow">¶</a></p>
+<p id="appendix-B.2-2">Extended the scope to the EPP key data interface, and reorganised the
+recommendations around a single principle: values that need no local
+implementation <span class="bcp14">MUST</span> be accepted, and values that do (e.g. new digest
+types) <span class="bcp14">MAY</span> be rejected until the registry has implemented them.<a href="#appendix-B.2-2" class="pilcrow">¶</a></p>
+<p id="appendix-B.2-3">Described the relationship with CDS/CDNSKEY processing and RFC 10026,
+which this document does not modify, and why the EPP DS data interface
+remains the route for newly assigned algorithms.<a href="#appendix-B.2-3" class="pilcrow">¶</a></p>
+<p id="appendix-B.2-4">Removed the arbitrary targets for implementing changes and replaced
+with text that reflects intent. Added an example to <a href="#existing" class="auto internal xref">Section 5.3</a> in
+the hope that it is now clearer.<a href="#appendix-B.2-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="draft-jabley-regext-allowable-dnssec-parameters-03">
@@ -2059,13 +2060,14 @@ to <a href="#existing" class="auto internal xref">Section 5.3</a> in the hope th
 recommendations and the security considerations. Referred to
 draft-jabley-dnsop-pq-dnssec-transition for the post-quantum
 transition, of which this document is the first step, instead of
-describing it here. Regenerated the example allowlist output, which
-now includes algorithm 19. Added a note on the use of AI tools in
-preparing the document. Digest types marked "MUST NOT" for delegation in the IANA
-registry are now rejected, so that registries do not publish SHA-1
-DS records; regenerated the example allowlist output accordingly.
-Cited SSAC report SAC137, which recommends the same policy for
-algorithm numbers.<a href="#appendix-B.3-1" class="pilcrow">¶</a></p>
+describing it here.<a href="#appendix-B.3-1" class="pilcrow">¶</a></p>
+<p id="appendix-B.3-2">Digest types marked "MUST NOT" for delegation in the IANA registry
+are now rejected, so that registries do not publish SHA-1 DS records.
+Regenerated the example allowlist output accordingly; it now also
+includes algorithm 19.<a href="#appendix-B.3-2" class="pilcrow">¶</a></p>
+<p id="appendix-B.3-3">Cited SSAC report SAC137, which recommends the same policy for
+algorithm numbers.<a href="#appendix-B.3-3" class="pilcrow">¶</a></p>
+<p id="appendix-B.3-4">Added a note on the use of AI tools in preparing the document.<a href="#appendix-B.3-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="draft-jabley-regext-allowable-dnssec-parameters-04">
@@ -2075,8 +2077,9 @@ algorithm numbers.<a href="#appendix-B.3-1" class="pilcrow">¶</a></p>
         </h3>
 <p id="appendix-B.4-1">Referred to the registry workstream in
 draft-jabley-dnsop-pq-dnssec-transition, which no longer describes a
-sequence of steps. Spelled RRSet consistently, and named the models
-used in the note on the use of AI tools.<a href="#appendix-B.4-1" class="pilcrow">¶</a></p>
+sequence of steps.<a href="#appendix-B.4-1" class="pilcrow">¶</a></p>
+<p id="appendix-B.4-2">Spelled RRSet consistently, and named the models used in the note on
+the use of AI tools.<a href="#appendix-B.4-2" class="pilcrow">¶</a></p>
 </section>
 </div>
 </section>
