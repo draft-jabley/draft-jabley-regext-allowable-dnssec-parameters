@@ -611,10 +611,6 @@ reformatted here for brevity:
 
 This section is intended to be removed before publication.
 
-## draft-jabley-regext-allowable-dnssec-parameters-00
-
-Initial draft circulated for comment.
-
 ## draft-jabley-regext-allowable-dnssec-parameters-01
 
 Added a script to illustrate how allow lists might be constructed
