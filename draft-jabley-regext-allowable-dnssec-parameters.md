@@ -619,20 +619,24 @@ using the machine interface to the relevant IANA registries.
 ## draft-jabley-regext-allowable-dnssec-parameters-02
 
 Added a section on implementation decisions, and discussion on the
-relative simplicity of managing allowlists for algorithm numbers
-vs. digest types, given the potential implications of different digest
+relative simplicity of managing allowlists for algorithm numbers vs.
+digest types, given the potential implications of different digest
 sizes on (e.g.) database schemas. Correspondingly, tightened the
 restrictions around private-use digest types and reflected that change
-in the recommendations in the example script. Extended the scope to
-the EPP key data interface, and reorganised the recommendations around
-a single principle: values that need no local implementation MUST be
-accepted, and values that do (e.g. new digest types) MAY be rejected
-until the registry has implemented them. Described the relationship
-with CDS/CDNSKEY processing and RFC 10026, which this document does not
-modify, and why the EPP DS data interface remains the route for newly
-assigned algorithms.  Removed the arbitrary targets for implementing
-changes and replaced with text that reflects intent. Added an example
-to {{existing}} in the hope that it is now clearer.
+in the recommendations in the example script.
+
+Extended the scope to the EPP key data interface, and reorganised the
+recommendations around a single principle: values that need no local
+implementation MUST be accepted, and values that do (e.g. new digest
+types) MAY be rejected until the registry has implemented them.
+
+Described the relationship with CDS/CDNSKEY processing and RFC 10026,
+which this document does not modify, and why the EPP DS data interface
+remains the route for newly assigned algorithms.
+
+Removed the arbitrary targets for implementing changes and replaced
+with text that reflects intent. Added an example to {{existing}} in
+the hope that it is now clearer.
 
 ## draft-jabley-regext-allowable-dnssec-parameters-03
 
@@ -640,20 +644,26 @@ Shortened the introduction and removed repetition between the
 recommendations and the security considerations. Referred to
 draft-jabley-dnsop-pq-dnssec-transition for the post-quantum
 transition, of which this document is the first step, instead of
-describing it here. Regenerated the example allowlist output, which
-now includes algorithm 19. Added a note on the use of AI tools in
-preparing the document. Digest types marked "&#77;UST NOT" for delegation in the IANA
-registry are now rejected, so that registries do not publish SHA-1
-DS records; regenerated the example allowlist output accordingly.
+describing it here.
+
+Digest types marked "&#77;UST NOT" for delegation in the IANA registry
+are now rejected, so that registries do not publish SHA-1 DS records.
+Regenerated the example allowlist output accordingly; it now also
+includes algorithm 19.
+
 Cited SSAC report SAC137, which recommends the same policy for
 algorithm numbers.
+
+Added a note on the use of AI tools in preparing the document.
 
 ## draft-jabley-regext-allowable-dnssec-parameters-04
 
 Referred to the registry workstream in
 draft-jabley-dnsop-pq-dnssec-transition, which no longer describes a
-sequence of steps. Spelled RRSet consistently, and named the models
-used in the note on the use of AI tools.
+sequence of steps.
+
+Spelled RRSet consistently, and named the models used in the note on
+the use of AI tools.
 
 
 # Acknowledgments
