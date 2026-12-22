@@ -62,10 +62,11 @@ informative:
 --- abstract
 
 The Extensible Provisioning Protocol (EPP) is used to submit DNSSEC
-parameters for domain names to domain name registries. Registries
-and registrars often restrict the values they accept, and those
+parameters for domain names to domain name registries. Registries and
+registrars often restrict the values they accept, and those
 restrictions vary from registry to registry. The resulting uncertainty
 makes it difficult for DNS operators to adopt new algorithms.
+
 This document recommends that registries and registrars base their
 acceptance policies on the IANA registries for DNSSEC algorithms and
 digest types, and distinguishes between values that can be accepted
@@ -665,7 +666,8 @@ sequence of steps.
 Spelled RRSet consistently, and named the models used in the note on
 the use of AI tools.
 
-Updated the references to companion drafts.
+Split the abstract into paragraphs. Updated the references to
+companion drafts.
 
 
 # Acknowledgments
